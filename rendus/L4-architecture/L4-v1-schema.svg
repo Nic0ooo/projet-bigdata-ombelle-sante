@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1100" viewBox="0 0 1700 1100" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">
+<defs><marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#333"/></marker>
+<marker id="arb" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#0b5394"/></marker></defs>
+<rect width="1700" height="1100" fill="#ffffff"/>
+<text x="850.0" y="34" font-size="21" font-weight="bold" text-anchor="middle" fill="#1a1a1a" >L4 v1 — Architecture Ombelle Santé : sources (L2 v4) → bronze → silver → gold</text>
+<text x="850.0" y="58" font-size="13" font-weight="normal" text-anchor="middle" fill="#555" >Dernière sortie prise en compte : R4 · 30/11/2026 · flèches pleines = LOT (fréquence indiquée) · pointillés = non raccordé</text>
+<rect x="450" y="72" width="830" height="840" rx="14" fill="#eef6ee" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="865.0" y="94" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1b5e20" >HÉBERGEUR HDS ACTUEL D'OMBELLE — certifié HDS · données dans l'EEE · contrat jusqu'au 31/01/2028 (D1, R4)</text>
+<text x="865.0" y="112" font-size="12" font-weight="normal" text-anchor="middle" fill="#1b5e20" >2 copies (prod + sauvegarde 2e site) · formats ouverts (réversibilité) · dév fictif, recette pseudonymisée, prod</text>
+<text x="205" y="125" font-size="15" font-weight="bold" text-anchor="middle" fill="#1a1a1a" >SOURCES (L2 v4)</text>
+<rect x="20" y="140" width="370" height="56" rx="8" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="32" y="163" font-size="14" font-weight="bold" text-anchor="start" fill="#1a1a1a" >1. DPI principal (9 établissements)</text>
+<text x="32" y="184" font-size="13" font-weight="normal" text-anchor="start" fill="#0b5394" >LOT · chaque nuit 2h · CSV complet 2 Go</text>
+<line x1="390" y1="168.0" x2="488" y2="168.0" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="20" y="208" width="370" height="56" rx="8" fill="#f4f4f4" stroke="#999" stroke-width="1.5" stroke-dasharray="6,4"/>
+<text x="32" y="231" font-size="14" font-weight="bold" text-anchor="start" fill="#777" >2. DPI des 3 établissements rachetés</text>
+<text x="32" y="252" font-size="13" font-weight="normal" text-anchor="start" fill="#999" >NON RACCORDÉ (D3, H31)</text>
+<rect x="20" y="276" width="370" height="56" rx="8" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="32" y="299" font-size="14" font-weight="bold" text-anchor="start" fill="#1a1a1a" >3. PMSI (codage des séjours)</text>
+<text x="32" y="320" font-size="13" font-weight="normal" text-anchor="start" fill="#0b5394" >LOT · mensuel</text>
+<line x1="390" y1="304.0" x2="488" y2="304.0" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="20" y="344" width="370" height="56" rx="8" fill="#f4f4f4" stroke="#999" stroke-width="1.5" stroke-dasharray="6,4"/>
+<text x="32" y="367" font-size="14" font-weight="bold" text-anchor="start" fill="#777" >4. Planning des équipes</text>
+<text x="32" y="388" font-size="13" font-weight="normal" text-anchor="start" fill="#999" >NON RACCORDÉ (aucune décision)</text>
+<rect x="20" y="412" width="370" height="56" rx="8" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="32" y="435" font-size="14" font-weight="bold" text-anchor="start" fill="#1a1a1a" >5. Oxymètre de nuit (Vitalink)</text>
+<text x="32" y="456" font-size="13" font-weight="normal" text-anchor="start" fill="#0b5394" >LOT · chaque jour 6h30 · API</text>
+<line x1="390" y1="440.0" x2="488" y2="440.0" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="20" y="480" width="370" height="56" rx="8" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="32" y="503" font-size="14" font-weight="bold" text-anchor="start" fill="#1a1a1a" >6. Tensiomètre (Vitalink)</text>
+<text x="32" y="524" font-size="13" font-weight="normal" text-anchor="start" fill="#0b5394" >LOT · chaque jour 6h30 · API</text>
+<line x1="390" y1="508.0" x2="488" y2="508.0" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="20" y="548" width="370" height="56" rx="8" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="32" y="571" font-size="14" font-weight="bold" text-anchor="start" fill="#1a1a1a" >7. Balance (Vitalink)</text>
+<text x="32" y="592" font-size="13" font-weight="normal" text-anchor="start" fill="#0b5394" >LOT · chaque jour 6h30 · API</text>
+<line x1="390" y1="576.0" x2="488" y2="576.0" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="20" y="616" width="370" height="56" rx="8" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="32" y="639" font-size="14" font-weight="bold" text-anchor="start" fill="#1a1a1a" >8. Podomètre (Vitalink)</text>
+<text x="32" y="660" font-size="13" font-weight="normal" text-anchor="start" fill="#0b5394" >LOT · chaque jour 6h30 · API</text>
+<line x1="390" y1="644.0" x2="488" y2="644.0" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="20" y="684" width="370" height="56" rx="8" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="32" y="707" font-size="14" font-weight="bold" text-anchor="start" fill="#1a1a1a" >9. Alertes + heures de rappel</text>
+<text x="32" y="728" font-size="13" font-weight="normal" text-anchor="start" fill="#0b5394" >LOT · chaque jour</text>
+<line x1="390" y1="712.0" x2="488" y2="712.0" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="20" y="752" width="370" height="56" rx="8" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="32" y="775" font-size="14" font-weight="bold" text-anchor="start" fill="#1a1a1a" >10. Historique Vitalink 4 ans</text>
+<text x="32" y="796" font-size="13" font-weight="normal" text-anchor="start" fill="#b35900" >LOT UNIQUE · export art. 7.4</text>
+<line x1="390" y1="780.0" x2="488" y2="780.0" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="20" y="820" width="370" height="56" rx="8" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="32" y="843" font-size="14" font-weight="bold" text-anchor="start" fill="#1a1a1a" >11. Relevé des hospitalisations</text>
+<text x="32" y="864" font-size="13" font-weight="normal" text-anchor="start" fill="#0b5394" >LOT · chaque jour (centre de suivi)</text>
+<line x1="390" y1="848.0" x2="488" y2="848.0" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 400 412 q 10 0 10 10 v 240 q 0 10 -10 10" fill="none" stroke="#0b5394" stroke-width="1.2"/>
+<text x="416" y="558" font-size="11" font-weight="normal" text-anchor="start" fill="#0b5394" transform="rotate(-90 416 558)">1 appel/patient/jour</text>
+<rect x="495" y="140" width="180" height="736" rx="8" fill="#f3dcc4" stroke="#8c5a2b" stroke-width="2"/>
+<text x="585.0" y="170" font-size="17" font-weight="bold" text-anchor="middle" fill="#6d3f12" >BRONZE</text>
+<text x="585.0" y="190" font-size="13" font-weight="normal" text-anchor="middle" fill="#1a1a1a" >brut, nominatif</text>
+<text x="507" y="230" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >Accès : data engineer</text>
+<text x="507" y="249" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >seulement</text>
+<text x="507" y="268" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" ></text>
+<text x="507" y="287" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >· 30 derniers exports DPI</text>
+<text x="507" y="306" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >· mesures à la seconde,</text>
+<text x="507" y="325" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >  1 an glissant (H26)</text>
+<text x="507" y="344" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >· historique : résumé</text>
+<text x="507" y="363" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >  puis supprimé</text>
+<text x="507" y="382" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" ></text>
+<text x="507" y="401" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >Pourquoi : rejouer un</text>
+<text x="507" y="420" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >chargement sans</text>
+<text x="507" y="439" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >redemander à la source</text>
+<text x="507" y="458" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >(export Vitalink 60 j,</text>
+<text x="507" y="477" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >facturé, R3)</text>
+<rect x="695" y="200" width="80" height="520" rx="8" fill="#fff3c4" stroke="#b28704" stroke-width="1.8"/>
+<text x="735" y="235" font-size="15" font-weight="bold" text-anchor="middle" fill="#7a5c00" >P</text>
+<text x="735" y="263" font-size="15" font-weight="bold" text-anchor="middle" fill="#7a5c00" >S</text>
+<text x="735" y="291" font-size="15" font-weight="bold" text-anchor="middle" fill="#7a5c00" >E</text>
+<text x="735" y="319" font-size="15" font-weight="bold" text-anchor="middle" fill="#7a5c00" >U</text>
+<text x="735" y="347" font-size="15" font-weight="bold" text-anchor="middle" fill="#7a5c00" >D</text>
+<text x="735" y="375" font-size="15" font-weight="bold" text-anchor="middle" fill="#7a5c00" >O</text>
+<text x="735" y="403" font-size="15" font-weight="bold" text-anchor="middle" fill="#7a5c00" >N</text>
+<text x="735" y="431" font-size="15" font-weight="bold" text-anchor="middle" fill="#7a5c00" >Y</text>
+<text x="735" y="459" font-size="15" font-weight="bold" text-anchor="middle" fill="#7a5c00" >M</text>
+<text x="735" y="487" font-size="15" font-weight="bold" text-anchor="middle" fill="#7a5c00" >I</text>
+<text x="735" y="515" font-size="15" font-weight="bold" text-anchor="middle" fill="#7a5c00" >S</text>
+<text x="735" y="543" font-size="15" font-weight="bold" text-anchor="middle" fill="#7a5c00" >A</text>
+<text x="735" y="571" font-size="15" font-weight="bold" text-anchor="middle" fill="#7a5c00" >T</text>
+<text x="735" y="599" font-size="15" font-weight="bold" text-anchor="middle" fill="#7a5c00" >I</text>
+<text x="735" y="627" font-size="15" font-weight="bold" text-anchor="middle" fill="#7a5c00" >O</text>
+<text x="735" y="655" font-size="15" font-weight="bold" text-anchor="middle" fill="#7a5c00" >N</text>
+<line x1="675" y1="460" x2="695" y2="460" stroke="#7a5c00" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="795" y="200" width="190" height="520" rx="8" fill="#e4e7eb" stroke="#5f6b77" stroke-width="2"/>
+<line x1="775" y1="460" x2="795" y2="460" stroke="#7a5c00" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="890.0" y="230" font-size="17" font-weight="bold" text-anchor="middle" fill="#37414b" >SILVER</text>
+<text x="890.0" y="250" font-size="13" font-weight="normal" text-anchor="middle" fill="#1a1a1a" >nettoyé, pseudonymisé</text>
+<text x="807" y="288" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >Accès : data engineer,</text>
+<text x="807" y="307" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >data scientist habilité</text>
+<text x="807" y="326" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" ></text>
+<text x="807" y="345" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >Contrôles à chaque</text>
+<text x="807" y="364" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >chargement :</text>
+<text x="807" y="383" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >· nuit complète</text>
+<text x="807" y="402" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >  (28 800 mesures)</text>
+<text x="807" y="421" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >· valeurs plausibles</text>
+<text x="807" y="440" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >· export DPI présent</text>
+<text x="807" y="459" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >· patient connu (H7)</text>
+<text x="807" y="478" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >Échec → quarantaine</text>
+<text x="807" y="497" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" ></text>
+<text x="807" y="516" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >Filtre 9 étab. pour le</text>
+<text x="807" y="535" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >score (H31) · résumés</text>
+<text x="807" y="554" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >par nuit et par patient</text>
+<rect x="695" y="740" width="290" height="95" rx="8" fill="#fde2e2" stroke="#b71c1c" stroke-width="1.8"/>
+<text x="840" y="765" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#8e0000" >Table de correspondance patient</text>
+<text x="840" y="785" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1a1a1a" >gardée à part · accès très restreint</text>
+<text x="840" y="803" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1a1a1a" >accès nominatif journalisé (L3 v2)</text>
+<text x="840" y="821" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1a1a1a" >sert à ré-identifier pour le soin (G1)</text>
+<text x="1142.5" y="190" font-size="17" font-weight="bold" text-anchor="middle" fill="#7a5c00" >GOLD (prêt métier)</text>
+<rect x="1025" y="210" width="235" height="140" rx="8" fill="#f8e7a6" stroke="#a67c00" stroke-width="2"/>
+<text x="1037" y="236" font-size="14.5" font-weight="bold" text-anchor="start" fill="#5c4300" >G1 · Tableau de nuit</text>
+<text x="1037" y="266" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >mis à jour chaque jour à 7h</text>
+<text x="1037" y="290" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >évolution sur plusieurs nuits</text>
+<text x="1037" y="314" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >aucun ordre calculé (H25)</text>
+<line x1="985" y1="300" x2="1025" y2="280" stroke="#5f6b77" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="1025" y="425" width="235" height="140" rx="8" fill="#f8e7a6" stroke="#a67c00" stroke-width="2"/>
+<text x="1037" y="451" font-size="14.5" font-weight="bold" text-anchor="start" fill="#5c4300" >G2 · Indicateurs mensuels</text>
+<text x="1037" y="481" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >réhospit. 14 % → 13 % (H29)</text>
+<text x="1037" y="505" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >délai nuit 47 → ≤ 30 min (H30)</text>
+<text x="1037" y="529" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >3 étab. rachetés à part</text>
+<line x1="985" y1="470" x2="1025" y2="495" stroke="#5f6b77" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="1025" y="640" width="235" height="140" rx="8" fill="#f8e7a6" stroke="#a67c00" stroke-width="2"/>
+<text x="1037" y="666" font-size="14.5" font-weight="bold" text-anchor="start" fill="#5c4300" >G3 · Jeu d'entraînement</text>
+<text x="1037" y="696" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >score : pilotage seulement</text>
+<text x="1037" y="720" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >espace d'analyse isolé</text>
+<text x="1037" y="744" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >aucun lien vers G1 (H25)</text>
+<line x1="985" y1="640" x2="1025" y2="710" stroke="#5f6b77" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="1500.0" y="190" font-size="15" font-weight="bold" text-anchor="middle" fill="#1a1a1a" >QUI L'UTILISE</text>
+<rect x="1320" y="235" width="360" height="90" rx="8" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="1334" y="261" font-size="14.5" font-weight="bold" text-anchor="start" fill="#1a1a1a" >Infirmières du centre de suivi</text>
+<text x="1334" y="285" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >ré-identifié, pour le soin seulement</text>
+<text x="1334" y="305" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >consulté la nuit, quand une alerte arrive</text>
+<line x1="1260" y1="280" x2="1320" y2="280" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="1320" y="450" width="360" height="90" rx="8" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="1334" y="476" font-size="14.5" font-weight="bold" text-anchor="start" fill="#1a1a1a" >DG, directrice médicale, DIM</text>
+<text x="1334" y="500" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >chiffres agrégés, aucune décision</text>
+<text x="1334" y="520" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >sur un patient</text>
+<line x1="1260" y1="495" x2="1320" y2="495" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="1320" y="665" width="360" height="90" rx="8" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="1334" y="691" font-size="14.5" font-weight="bold" text-anchor="start" fill="#1a1a1a" >Data scientist</text>
+<text x="1334" y="715" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >données pseudonymisées seulement</text>
+<text x="1334" y="735" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1a1a1a" >sans lien vers le soin</text>
+<line x1="1260" y1="710" x2="1320" y2="710" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="20" y="940" width="1260" height="62" rx="8" fill="#e3f0fb" stroke="#0b5394" stroke-width="2"/>
+<text x="34" y="966" font-size="13.5" font-weight="bold" text-anchor="start" fill="#0b3d6e" >HORS PLATEFORME, inchangé : Vitalink calcule les alertes en TEMPS RÉEL (FLUX existant) avec des seuils réglés patient par patient par le médecin (H25)</text>
+<text x="34" y="988" font-size="12.5" font-weight="normal" text-anchor="start" fill="#0b3d6e" >Vitalink garde aussi ses propres copies (certification HDS à vérifier, H17) · la nuit en cours n'est vue qu'à travers ces alertes (D2)</text>
+<path d="M 1280 971 H 1297 V 305 H 1318" fill="none" stroke="#0b5394" stroke-width="2" marker-end="url(#arb)"/>
+<text x="1305" y="1000" font-size="12.5" font-weight="bold" text-anchor="start" fill="#0b5394" >alerte en direct</text>
+<text x="20" y="1060" font-size="12.5" font-weight="normal" text-anchor="start" fill="#444" >Exclus du schéma par choix : aucune alerte ni aucun classement calculés par la plateforme (hors dispositif médical, H25) · aucune source raccordée sans décision qui l'utilise.</text>
+<text x="20" y="1082" font-size="12.5" font-weight="normal" text-anchor="start" fill="#444" >Sources : L2 v4 (volumes), L3 v2 (mesures de sécurité), fiches D1 hébergement, D2 lots, D3 PMSI ; hypothèses H… du registre.</text>
+</svg>
