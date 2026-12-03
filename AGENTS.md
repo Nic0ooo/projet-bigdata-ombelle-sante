@@ -62,7 +62,13 @@ Heures locales (Lyon). Les sorties d'information R tombent pour tous les trinôm
 
 ### État d'avancement
 
-> À mettre à jour à chaque sortie. **Dernière sortie reçue : R5** (30/11/2026, 18h). Tant qu'une sortie n'est pas arrivée, son contenu est inconnu : ne rien en supposer dans les livrables hors du registre des hypothèses.
+> À mettre à jour à chaque sortie. **Dernière sortie reçue : R6** (03/12/2026, 9h45). Tant qu'une sortie n'est pas arrivée, son contenu est inconnu : ne rien en supposer dans les livrables hors du registre des hypothèses.
+
+| Sortie | Fait majeur (copie fidèle dans `docs/sorties/`) | Effet sur le dossier |
+|---|---|---|
+| R4 (30/11, 14h) | Audit interne : 14 % de réhospitalisation à 30 j (19 % sans suivi) ; 41 % d'alertes sans gravité, 47 min de prise en charge la nuit ; PMSI à 18 % d'erreurs dans les 3 établissements rachetés (4 % ailleurs) ; choix d'hébergeur rouvert dans 14 mois (contrat jusqu'au 31/01/2028). | L1 v4 (cible 13 %, délai ≤ 30 min), L2 v4, L3 v2, L4 v1 ; H29–H34. |
+| R5 (30/11, 18h) | L'ARS finance la télésurveillance, pas la prédiction des réhospitalisations ; enveloppe ramenée à **630 k€ sur 18 mois**. | H10 confirmée ; retrait du score proposé, à trancher dans L5. Écart signalé : L4 v1 rapporte encore le run à 900 k€ et garde la brique G3 du score. |
+| R6 (03/12, 9h45) | DRH : en interne, une analyste du contrôle de gestion à mi-temps (tableaux de bord financiers), aucun data engineer ni data scientist ; recruter un data engineer ≈ 4 mois, ≈ 75 k€/an chargé ; prestataire data engineer confirmé ≈ 650 € HT/jour. | À traiter : entrée R6 du journal, registre (H16, H34…), L5 (rendu 5, 03/12 12h15). |
 
 ## Livrables
 
@@ -116,7 +122,7 @@ AGENTS.md / CLAUDE.md         instructions (CLAUDE.md -> AGENTS.md)
 README.md                     présentation et prise en main
 docs/                         énoncés Ombelle/ESGI (PDF) — lecture seule
   texte/                      extraction texte des PDF (pour les agents)
-  sorties/                    copie fidèle et datée de chaque sortie R reçue (R1…R7)
+  sorties/                    copie fidèle et datée de chaque sortie R reçue (R1…R6 à ce jour, R7 à l'oral)
   aide-memoire.md             formules, RGPD, médaillon, ordres de grandeur
 rendus/
   registre-hypotheses.md      registre vivant (une seule version, jamais de ligne supprimée)

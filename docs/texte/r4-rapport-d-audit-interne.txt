@@ -1,0 +1,36 @@
+             R4 : Rapport d'audit interne
+                  Ce que
+                               Qualité des données, besoin réel, hébergement
+               ça tranche
+                               Synthèse de l'audit qualité de novembre : alertes,
+                    Contenu
+                               réhospitalisations, codage PMSI, hébergement
+                    Mode        Présentiel
+                               Le besoin réel est de mieux trier les alertes, pas d'en produire
+                               plus. Valeur de départ pour l'indicateur de réhospitalisation : 14 %.
+                  Note
+                               Le PMSI n'est pas homogène, contrairement à ce que disait le
+               formateur
+                               DIM. Le choix d'hébergement se rouvre dans 14 mois. C'est la
+                               sortie qui fait tomber le plus d'hypothèses.
+
+               Partagée
+                    Quand      November 30, 2026 2:00 PM
+
+                  Audit qualité, novembre 2026, synthèse remise à la direction
+                  Télésurveillance. Sur un échantillon de trois mois, 41 % des alertes transmises
+                  au centre de suivi se sont révélées sans gravité après rappel du patient. La nuit,
+                  le délai moyen de prise en charge d'une alerte atteint 47 minutes. Deux
+                  dégradations réelles n'ont été repérées que le lendemain matin.
+                  Taux de réhospitalisation à 30 jours : 14 % chez les patients suivis par Ombelle
+                  Domicile, 19 % chez les patients sortis sans télésurveillance.
+                  Codage PMSI. Le taux d'erreur de codage relevé dans les trois établissements
+                  rachetés en 2025 est de 18 %, contre 4 % dans les autres établissements.
+                  Hébergement. Le contrat avec l'hébergeur certifié HDS arrive à échéance le 31
+                  janvier 2028.
+
+
+
+
+R4 : Rapport d'audit interne                                                                           1
+
