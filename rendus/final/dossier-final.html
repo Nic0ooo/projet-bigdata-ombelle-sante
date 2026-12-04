@@ -10,6 +10,7 @@ th,td{border:0.5px solid #999;padding:3px;font-size:8pt;vertical-align:top}
 th{background:#eee}
 pre{font-size:6.5pt;white-space:pre;margin:3pt 0;line-height:1.15}
 code{font-size:8pt}pre code{font-size:6.5pt}
+img{max-width:100%;height:auto;display:block;margin:4px auto}
 </style></head><body><section class="port"><h1>Ombelle Santé — Dossier final — 04/12/2026</h1>
 <p><strong>Proposition (≤ 12 p.) · Chemin (≤ 5 p.) · Annexes</strong></p>
 <p>Dernière sortie prise en compte : R6</p>
@@ -548,26 +549,7 @@ code{font-size:8pt}pre code{font-size:6.5pt}
 <p>Dernière sortie prise en compte : R6. Remplace la v1 (conservée). Ce qui change : score retiré [R5 ; L5 v2] → zone G3, calcul d'entraînement, pic de l'historique Vitalink et fiche D3 recadrée ; équipe de run alignée sur L5 (H34 tombée → H36, H37) ; licences par développeur [H42] ; montants TTC [H41] ; enveloppe 630 k€ [R5]. Repart des sources et volumes de L2 v5 (volumes identiques à L2 v4), des mesures de L3 v3 et de la décision de L1 v5. Chaque brique répond à une contrainte nommée (R…, H…, L…). Unités : 1 Go = 1 000 Mo, 1 To = 1 000 Go. D1 à D3 tranchés par l'équipe (chef de projet).</p>
 </blockquote>
 <h2>1. Schéma (sources L2 v5 → bronze → silver → gold)</h2>
-<pre><code> SOURCES (L2 v5)                     HÉBERGEUR HDS ACTUEL d'Ombelle — certifié HDS, données dans l'EEE  [R2, R4, D1]
-                                     contrat jusqu'au 31/01/2028, sauvegarde sur un 2e site (2 copies) [L3 v3, H33]
-                                     Outils libres : Airbyte (lots), dbt Core (pseudonymisation, contrôles), PostgreSQL, Grafana [H42]
-                                   ┌────────────────────────────────────────────────────────────────────────────┐
- 1 DPI principal (9 étab.) ─ LOT, chaque nuit 2h, CSV complet 2 Go ─►│ BRONZE (brut, nominatif)   ║   SILVER (nettoyé)   ║   GOLD (prêt métier)    │
- 3 PMSI ──────────────────── LOT, mensuel ─────────────────────────►│ data engineer seulement    ║   pseudonymisé       ║                          │
- 5 Oxymètre  ┐                                                       │ · 30 derniers exports DPI  ║  · contrôles à       ║ G1 Tableau de nuit ─────┼─► Infirmières du centre
- 6 Tensiomètre├ API Vitalink : LOT, 1 appel/patient/jour à 6h30 ────►│ · mesures à la seconde,    ║    chaque chargement ║   (mis à jour à 7h)      │   de suivi (ré-identifié
- 7 Balance   │  (limite 1 appel/min/patient respectée) [R2, D2]     │   1 an glissant [H26]      ║  · 3 rachetés publiés║                          │   pour le soin seulement)
- 8 Podomètre ┘                                                       │                            ║    à part [R4]       ║ G2 Indicateurs mensuels ┼─► DG, directrice médicale,
- 9 Alertes + heures de rappel ─ LOT, quotidien ────────────────────►│                            ║  · résumés par nuit  ║   (14 %→13 % ; 47→30 min ;│   DIM (3 rachetés à part)
-11 Relevé des hospitalisations ─ LOT, quotidien ───────────────────►│                            ║                      ║   3 rachetés à part)     │
-                                                                     │       PSEUDONYMISATION ═══►╝ table de correspondance  │                          │
- 2 DPI des 3 étab. rachetés ┄┄ NON RACCORDÉ (D3, H18)                │       à part, accès nominatif journalisé [L3 v3]      │                          │
- 4 Planning des équipes ┄┄┄┄┄ NON RACCORDÉ (aucune décision, L3 v3)  └────────────────────────────────────────────────────────────────────────────┘
-10 Historique Vitalink 4 ans ┄┄ NON CHARGÉ (score retiré, R5)
-
- HORS PLATEFORME, inchangé : Vitalink calcule les alertes en temps réel → centre de suivi (FLUX existant, seuils réglés par patient par le médecin) [R2, H25]
- Vitalink héberge ses propres copies (HDS à vérifier, H17). Environnements : dév sur données fictives, recette pseudonymisée, prod [L3 v3].
-</code></pre>
+<p><img alt="Schéma d'architecture L4 v2 : sources, bronze, pseudonymisation, silver, gold, utilisateurs, chez l'hébergeur HDS" src="file:///Users/nicolasguilland/Library/Mobile%20Documents/com~apple~CloudDocs/ESGI/M2/ProjetBigData/rendus/L4-architecture/L4-v2-schema.svg" /></p>
 <table>
 <thead>
 <tr>
@@ -604,11 +586,13 @@ code{font-size:8pt}pre code{font-size:6.5pt}
 </tr>
 </tbody>
 </table>
-<p><strong>Contrôles à chaque chargement</strong> (échec = lot en quarantaine, le tableau affiche la date de ses dernières données) :
-- nuit d'oxymètre complète (28 800 mesures attendues [L2 v5]) ;
-- valeurs plausibles ;
-- export DPI de la nuit présent, avec 40 tables environ [R2] ;
-- patient connu dans la table de correspondance [H7].</p>
+<p><strong>Contrôles à chaque chargement</strong> (échec = lot en quarantaine, le tableau affiche la date de ses dernières données) :</p>
+<ul>
+<li>nuit d'oxymètre complète (28 800 mesures attendues [L2 v5]) ;</li>
+<li>valeurs plausibles ;</li>
+<li>export DPI de la nuit présent, avec 40 tables environ [R2] ;</li>
+<li>patient connu dans la table de correspondance [H7].</li>
+</ul>
 <h2>2. Fiches de décision</h2>
 <h3>D1 — Hébergement</h3>
 <table>

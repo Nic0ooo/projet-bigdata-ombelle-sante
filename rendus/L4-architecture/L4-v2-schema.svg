@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1F2A37">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B4756"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="660" fill="#FFFFFF"/>
+
+  <!-- Titres de colonnes -->
+  <text x="10" y="28" font-size="14" font-weight="bold">SOURCES [L2 v5]</text>
+  <text x="950" y="28" font-size="14" font-weight="bold">UTILISATEURS</text>
+
+  <!-- Conteneur hébergeur HDS -->
+  <rect x="330" y="40" width="600" height="525" rx="12" fill="#EEF5F7" stroke="#0E6E7A" stroke-width="2"/>
+  <text x="345" y="62" font-size="13" font-weight="bold" fill="#0B5560">Hébergeur HDS actuel d'Ombelle — certifié HDS, données dans l'EEE [R2, R4, D1]</text>
+  <text x="345" y="80" fill="#0B5560">Contrat jusqu'au 31/01/2028, réversibilité exigée · sauvegarde sur un 2e site (2 copies) [L3 v3, H33]</text>
+
+  <!-- Sources raccordées -->
+  <g>
+    <rect x="10" y="100" width="290" height="46" rx="6" fill="#FFFFFF" stroke="#8795A1"/>
+    <text x="20" y="119" font-weight="bold">1 · DPI principal (9 établissements)</text>
+    <text x="20" y="136">LOT · chaque nuit à 2h · CSV complet 2 Go [R2]</text>
+
+    <rect x="10" y="156" width="290" height="46" rx="6" fill="#FFFFFF" stroke="#8795A1"/>
+    <text x="20" y="175" font-weight="bold">3 · PMSI (codage des séjours)</text>
+    <text x="20" y="192">LOT · mensuel · lecture seule [R1]</text>
+
+    <rect x="10" y="212" width="290" height="62" rx="6" fill="#FFFFFF" stroke="#8795A1"/>
+    <text x="20" y="231" font-weight="bold">5–8 · Capteurs Vitalink (API)</text>
+    <text x="20" y="248">oxymètre, tensiomètre, balance, podomètre</text>
+    <text x="20" y="265">LOT · 1 appel/patient/jour à 6h30 [R2, D2]</text>
+
+    <rect x="10" y="284" width="290" height="46" rx="6" fill="#FFFFFF" stroke="#8795A1"/>
+    <text x="20" y="303" font-weight="bold">9 · Alertes + heures de rappel</text>
+    <text x="20" y="320">LOT · quotidien [R4, H30]</text>
+
+    <rect x="10" y="340" width="290" height="46" rx="6" fill="#FFFFFF" stroke="#8795A1"/>
+    <text x="20" y="359" font-weight="bold">11 · Relevé des hospitalisations</text>
+    <text x="20" y="376">LOT · quotidien (centre de suivi) [H15]</text>
+  </g>
+
+  <!-- Sources non raccordées -->
+  <text x="10" y="416" font-weight="bold" fill="#6B7684">Non raccordées pendant le projet</text>
+  <rect x="10" y="424" width="290" height="32" rx="6" fill="#F4F5F6" stroke="#9AA5B1" stroke-dasharray="5 4"/>
+  <text x="20" y="444" fill="#6B7684">2 · DPI des 3 établissements rachetés [D3, H18]</text>
+  <rect x="10" y="464" width="290" height="32" rx="6" fill="#F4F5F6" stroke="#9AA5B1" stroke-dasharray="5 4"/>
+  <text x="20" y="484" fill="#6B7684">4 · Planning des équipes : aucune décision [L3 v3]</text>
+  <rect x="10" y="504" width="290" height="32" rx="6" fill="#F4F5F6" stroke="#9AA5B1" stroke-dasharray="5 4"/>
+  <text x="20" y="524" fill="#6B7684">10 · Historique Vitalink 4 ans : score retiré [R5]</text>
+
+  <!-- Flèches sources → bronze -->
+  <g stroke="#3B4756" stroke-width="1.5" marker-end="url(#ar)">
+    <line x1="300" y1="123" x2="343" y2="123"/>
+    <line x1="300" y1="179" x2="343" y2="179"/>
+    <line x1="300" y1="243" x2="343" y2="243"/>
+    <line x1="300" y1="307" x2="343" y2="307"/>
+    <line x1="300" y1="363" x2="343" y2="363"/>
+  </g>
+
+  <!-- BRONZE -->
+  <rect x="345" y="95" width="150" height="400" rx="8" fill="#F3E3D3" stroke="#B4530F" stroke-width="1.5"/>
+  <text x="358" y="118" font-size="14" font-weight="bold" fill="#8A3D08">BRONZE</text>
+  <text x="358" y="135" fill="#8A3D08">brut, nominatif</text>
+  <text x="358" y="165">Accès : data engineer</text>
+  <text x="358" y="181">seulement</text>
+  <text x="358" y="211">30 derniers exports</text>
+  <text x="358" y="227">DPI (60 Go)</text>
+  <text x="358" y="257">Mesures à la seconde :</text>
+  <text x="358" y="273">1 an glissant [H26]</text>
+  <text x="358" y="303">But : rejouer un</text>
+  <text x="358" y="319">chargement sans</text>
+  <text x="358" y="335">redemander à la source</text>
+
+  <!-- PSEUDONYMISATION -->
+  <rect x="503" y="215" width="124" height="120" rx="8" fill="#0E6E7A" stroke="#0B5560"/>
+  <text x="565" y="240" text-anchor="middle" font-weight="bold" fill="#FFFFFF" font-size="11">PSEUDONYMISATION</text>
+  <text x="565" y="260" text-anchor="middle" fill="#FFFFFF" font-size="11">bronze → silver</text>
+  <text x="565" y="280" text-anchor="middle" fill="#FFFFFF" font-size="11">table de</text>
+  <text x="565" y="294" text-anchor="middle" fill="#FFFFFF" font-size="11">correspondance à part,</text>
+  <text x="565" y="308" text-anchor="middle" fill="#FFFFFF" font-size="11">accès journalisé</text>
+  <text x="565" y="322" text-anchor="middle" fill="#FFFFFF" font-size="11">[L3 v3]</text>
+  <g stroke="#3B4756" stroke-width="1.5" marker-end="url(#ar)">
+    <line x1="495" y1="275" x2="501" y2="275"/>
+    <line x1="627" y1="275" x2="633" y2="275"/>
+  </g>
+
+  <!-- SILVER -->
+  <rect x="635" y="95" width="138" height="400" rx="8" fill="#E4E8EC" stroke="#6B7684" stroke-width="1.5"/>
+  <text x="647" y="118" font-size="14" font-weight="bold">SILVER</text>
+  <text x="647" y="135">nettoyé,</text><text x="647" y="150">pseudonymisé</text>
+  <text x="647" y="165">Contrôles à chaque</text>
+  <text x="647" y="181">chargement :</text>
+  <text x="647" y="199">· nuit complète</text>
+  <text x="647" y="215">  (28 800 mesures)</text>
+  <text x="647" y="231">· valeurs plausibles</text>
+  <text x="647" y="247">· export DPI présent</text>
+  <text x="647" y="263">· patient connu [H7]</text>
+  <text x="647" y="281">Échec → quarantaine</text>
+  <text x="647" y="311">Résumés par nuit</text>
+  <text x="647" y="341">3 rachetés publiés</text>
+  <text x="647" y="357">à part [R4]</text>
+
+  <!-- GOLD -->
+  <rect x="781" y="95" width="140" height="400" rx="8" fill="#F7EEC8" stroke="#A47A00" stroke-width="1.5"/>
+  <text x="793" y="118" font-size="14" font-weight="bold" fill="#6E5200">GOLD</text>
+  <text x="793" y="135" fill="#6E5200">prêt métier</text>
+  <rect x="791" y="150" width="120" height="90" rx="6" fill="#FFFFFF" stroke="#A47A00"/>
+  <text x="799" y="170" font-weight="bold">G1 Tableau</text>
+  <text x="799" y="186" font-weight="bold">de nuit</text>
+  <text x="799" y="206">mis à jour à 7h</text>
+  <text x="799" y="222">[L1 v5]</text>
+  <rect x="791" y="260" width="120" height="110" rx="6" fill="#FFFFFF" stroke="#A47A00"/>
+  <text x="799" y="280" font-weight="bold">G2 Indicateurs</text>
+  <text x="799" y="296" font-weight="bold">mensuels</text>
+  <text x="799" y="316">14 % → 13 %</text>
+  <text x="799" y="332">47 → ≤ 30 min</text>
+  <text x="799" y="348">3 rachetés à part</text>
+  <g stroke="#3B4756" stroke-width="1.5" marker-end="url(#ar)">
+    <line x1="773" y1="195" x2="789" y2="195"/>
+    <line x1="773" y1="315" x2="789" y2="315"/>
+  </g>
+
+  <!-- Outils et environnements -->
+  <text x="345" y="525">Outils libres : Airbyte (lots) · dbt Core (pseudonymisation, contrôles) · PostgreSQL · Grafana [H42]</text>
+  <text x="345" y="545">Environnements : dév sur données fictives · recette pseudonymisée · production [L3 v3]</text>
+
+  <!-- Utilisateurs -->
+  <rect x="950" y="150" width="240" height="80" rx="6" fill="#FFFFFF" stroke="#8795A1"/>
+  <text x="962" y="172" font-weight="bold">Infirmières du centre de suivi</text>
+  <text x="962" y="190">ré-identifié pour le soin seulement</text>
+  <text x="962" y="208">décision de L1 : qui rappeler</text>
+  <rect x="950" y="270" width="240" height="80" rx="6" fill="#FFFFFF" stroke="#8795A1"/>
+  <text x="962" y="292" font-weight="bold">DG, directrice médicale, DIM</text>
+  <text x="962" y="310">par établissement, chaque mois</text>
+  <text x="962" y="328">(3 rachetés à part) [R4]</text>
+  <g stroke="#3B4756" stroke-width="1.5" marker-end="url(#ar)">
+    <line x1="911" y1="190" x2="948" y2="190"/>
+    <line x1="911" y1="310" x2="948" y2="310"/>
+  </g>
+  <text x="929" y="182" font-size="10" text-anchor="middle">7h</text>
+  <text x="929" y="302" font-size="10" text-anchor="middle">mois</text>
+
+  <!-- Hors plateforme -->
+  <rect x="10" y="585" width="1180" height="62" rx="6" fill="#FFFFFF" stroke="#9AA5B1" stroke-dasharray="5 4"/>
+  <text x="22" y="607" font-weight="bold">Hors plateforme, inchangé :</text>
+  <text x="190" y="607">Vitalink calcule les alertes en temps réel → centre de suivi (FLUX existant, seuils réglés par patient par le médecin) [R2, H25].</text>
+  <text x="22" y="629">Vitalink héberge ses propres copies (HDS à vérifier, H17). Légende : trait plein = raccordé en LOT ; pointillé = non raccordé pendant le projet.</text>
+</svg>
