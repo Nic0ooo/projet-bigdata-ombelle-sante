@@ -1,0 +1,18 @@
+<section id="archi" class="alt">
+<p class="eyebrow">Architecture · Architecte</p>
+<h2>Un lot chaque matin, pseudonymisé dès l’entrée</h2>
+<div class="flow">
+<div class="step"><p class="t">Sources</p><p class="d">Vitalink 6h30, DPI 2h, PMSI mensuel</p></div>
+<div class="step"><p class="t">Bronze</p><p class="d">Brut nominatif, 1 an glissant</p></div>
+<div class="step key"><p class="t">Pseudonymisation</p><p class="d">Correspondance à part, accès journalisé</p></div>
+<div class="step"><p class="t">Silver</p><p class="d">Contrôles à chaque chargement, quarantaine</p></div>
+<div class="step"><p class="t">Gold</p><p class="d">Tableau de nuit à 7h ; indicateurs</p></div>
+</div>
+<div class="row">
+<div class="card"><h3>D1 · Hébergement</h3><p class="lbl">Hébergeur certifié HDS actuel jusqu’au 31/01/2028, réversibilité, remise en concurrence en sept. 2027 [R4].</p></div>
+<div class="card"><h3>D2 · Flux capteurs</h3><p class="lbl">Lot quotidien : 3 200 appels/jour au lieu de 4,6 M en flux. Le temps réel reste chez Vitalink [R2].</p></div>
+<div class="card"><h3>D3 · 3 rachetés</h3><p class="lbl">DPI non raccordé (autre éditeur, 18 % d’erreurs), indicateur publié à part [R4].</p></div>
+</div>
+<div class="foot"><p>Nohlan Hamidouche · architecte · L4 v2 · outils libres [H42]</p><p>5 / 10</p></div>
+<aside>Porteur : Nohlan Hamidouche. Outils libres chez l’hébergeur : Airbyte (lots), dbt Core (pseudonymisation, contrôles), PostgreSQL, Grafana. Contrôle type : 28 800 mesures attendues par nuit d’oxymètre, sinon lot en quarantaine et date des dernières données affichée. Pourquoi un lot : les 47 min sont un délai humain de tri, pas un retard de donnée ; un calcul temps réel qui alerte rapprocherait du dispositif médical (H25). Calcul : flux = 3 200 patients × 1 440 min = 4,6 M appels/jour ; lot = 3 200 appels/jour. Fiche C20 à C22.</aside>
+</section>
